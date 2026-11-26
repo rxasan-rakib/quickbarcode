@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thermal &amp; A4 Barcode Printer Setup Guide (Xprinter, Zebra, Rollo, Munbyn) | QuickBarcode</title>
+  <meta name="description" content="Step-by-step printer calibration guide for printing sharp, 1:1 exact-scale barcodes on Xprinter, Zebra, Munbyn, Rollo, Rongta, Brother thermal printers and A4/US Letter sticker sheets.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://quickbarcode.netlify.app/guides/thermal-printer-setup.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Thermal & A4 Barcode Printer Setup and Calibration Guide",
+    "description": "How to eliminate blank label skips, blurry bars, and sheet drift on thermal and A4 laser/inkjet barcode printers.",
+    "author": { "@type": "Organization", "name": "QuickBarcode" },
+    "publisher": { "@type": "Organization", "name": "QuickBarcode" },
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-26"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand" aria-label="QuickBarcode Home">
+        <img src="../assets/favicon.svg" alt="" width="30" height="30">
+        <span>QuickBarcode</span>
+        <span class="brand-badge">Free Studio</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="../index.html">Studio</a>
+        <a href="barcode-types.html">Barcode Formats</a>
+        <a href="thermal-printer-setup.html" class="active">Printer Setup</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="../index.html" class="btn btn-sm btn-primary">Open Studio</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="article-hero">
+    <div class="article-hero-inner">
+      <div class="breadcrumb"><a href="../index.html">Home</a> / Guides / Thermal &amp; A4 Printer Setup</div>
+      <h1>Thermal &amp; A4 Barcode Printer Calibration Guide</h1>
+      <p>Fix blank label skipping, cropped edges, and blurry barcodes on Xprinter, Zebra, Rollo, Munbyn, Rongta, TSC, and A4 sticker sheets in under 2 minutes.</p>
+    </div>
+  </section>
+
+  <main class="article-body">
+    <div class="ad-slot" data-ad-slot-key="article_top" style="margin-bottom:1.5rem;">
+      <span class="ad-label">Advertisement</span>
+      <p class="ad-placeholder-note">Google AdSense Article Header Slot</p>
+    </div>
+
+    <article class="content-section">
+      <h2>Part 1: Setting Up Direct Thermal Roll Printers</h2>
+      <p>
+        Direct thermal label printers (such as <strong>Xprinter XP-365B / XP-420B</strong>, <strong>Zebra ZD220 / GK420d</strong>, <strong>Rongta RP410</strong>, <strong>Munbyn</strong>, <strong>Rollo</strong>, and <strong>TSC TE200</strong>) rely on an exact match between three settings: your physical sticker roll size, your OS Printer Driver stock size, and your design size inside QuickBarcode.
+      </p>
+      <ol>
+        <li><strong>Measure One Sticker Carefully:</strong> Measure only the printable adhesive label (exclude the side backing liner and the 2–3 mm gap between labels). Common retail rolls are <code>50 × 30 mm</code>, <code>40 × 30 mm</code>, <code>38 × 25 mm</code>, or <code>58 × 40 mm</code>.</li>
+        <li><strong>Create the Stock Size in Windows / macOS Driver:</strong>
+          <ul>
+            <li><strong>Windows:</strong> Control Panel → Devices and Printers → Right-click your thermal printer → <em>Printing Preferences</em> → <em>Page Setup</em> → New Stock → enter exact Width &amp; Height in mm (e.g., <code>50 mm × 30 mm</code>) and set Media Type to <em>Labels with Gaps</em>.</li>
+            <li><strong>macOS:</strong> In the browser Print dialog → click <em>Paper Size</em> → <em>Manage Custom Sizes</em> → add exact Width &amp; Height with <code>0 mm</code> non-printable margins.</li>
+          </ul>
+        </li>
+        <li><strong>Run Printer Gap Auto-Calibration:</strong> If the printer feeds two blank labels after every print, hold down the printer's physical FEED button for 3–5 seconds until it flashes and automatically detects the gap sensor between stickers.</li>
+        <li><strong>Browser Print Dialog Settings (Critical):</strong>
+          <ul>
+            <li>Destination: Your Thermal Printer</li>
+            <li>Margins: <strong>None</strong></li>
+            <li>Scale: <strong>100% (Actual Size / Default)</strong></li>
+            <li>Headers and Footers: <strong>Unchecked</strong></li>
+            <li>Background Graphics: <strong>Checked</strong></li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2>Part 2: Printing on A4 &amp; US Letter Sticker Sheets</h2>
+      <p>
+        If you do not own a thermal printer, you can print hundreds of crisp, scannable barcodes on pre-cut A4 or US Letter self-adhesive sticker sheets using any office laser or inkjet printer.
+      </p>
+      <ol>
+        <li>Switch QuickBarcode's <strong>Size &amp; Page</strong> tab to <strong>A4 / Letter Sheet</strong>.</li>
+        <li>Select a matching grid preset (for example, <code>A4 3×8 (24/sheet)</code>, <code>A4 3×7 (21/sheet)</code>, or <code>US Letter Avery 5160</code>) or measure your sheet's exact Top Margin, Left Margin, Column/Row count, and Gaps.</li>
+        <li>Test once on plain white paper with <strong>Print light dashed cut guides</strong> enabled. Hold the printed test page directly behind a blank sticker sheet against a bright window to verify alignment before loading expensive sticker paper.</li>
+        <li>In your printer driver, select paper type <strong>Labels</strong> or <strong>Heavy Paper</strong> so laser toner fuses cleanly onto adhesive stock without smudging.</li>
+      </ol>
+
+      <h2>Troubleshooting Blurry Barcodes</h2>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Problem</th>
+              <th>Most Likely Cause</th>
+              <th>Quick Fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bars look fuzzy or grey on thermal print</td>
+              <td>Driver dithering/halftoning is enabled or darkness is too low</td>
+              <td>In Printer Preferences → Graphics, choose <strong>None / Monochrome</strong> dithering and increase Darkness (Density) to 8–10.</td>
+            </tr>
+            <tr>
+              <td>Scanner refuses to read barcode</td>
+              <td>Browser scaled the label down (e.g., 85%), crushing thin bars</td>
+              <td>Set browser Scale to <strong>100%</strong> or download the <strong>Print-Ready PDF</strong> and print from Adobe Acrobat at <em>Actual Size</em>.</td>
+            </tr>
+            <tr>
+              <td>Label prints split across two stickers</td>
+              <td>Windows driver stock height does not match roll height</td>
+              <td>Verify driver Page Setup height matches your physical label height (mm) and re-run gap calibration.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:1.5rem;">
+        <a href="../index.html" class="btn btn-primary">Design &amp; Test Print a Label Now</a>
+      </p>
+    </article>
+
+    <div class="ad-slot" data-ad-slot-key="article_bottom" style="margin-bottom:1.5rem;">
+      <span class="ad-label">Advertisement</span>
+      <p class="ad-placeholder-note">Google AdSense Article Footer Slot</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="margin-top:0;border-top:none;padding-top:0;">
+      <span>© 2026 QuickBarcode.</span>
+      <span><a href="../index.html">Home</a> · <a href="barcode-types.html">Barcode Formats</a> · <a href="../privacy-policy.html">Privacy</a> · <a href="../terms.html">Terms</a></span>
+    </div>
+  </footer>
+
+  <script src="../js/protect.js" defer></script>
+  <script src="../js/ads-config.js" defer></script>
+  <script src="../js/analytics-config.js" defer></script>
+  <script src="../js/tracker.js" defer></script>
+  <script src="../js/app.js" defer></script>
+</body>
+</html>

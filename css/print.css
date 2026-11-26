@@ -1,0 +1,106 @@
+/* ==========================================================================
+   QuickBarcode — Exact Physical Print Stylesheet
+   Ensures 1:1 mm/inch accuracy for Thermal Roll Printers & A4/Letter Sheets
+   ========================================================================== */
+
+#print-root {
+  display: none;
+}
+
+@media print {
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  /* Hide entire interactive web app UI during print */
+  body > *:not(#print-root) {
+    display: none !important;
+  }
+
+  #print-root {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    height: auto !important;
+  }
+
+  /* Thermal Roll Mode: each label is its own exact physical page */
+  .print-thermal-page {
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  .print-thermal-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* Sheet Mode (A4 / Letter / Custom): exact positioned sticker grid */
+  .print-sheet-page {
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .print-sheet-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .print-label-slot {
+    position: absolute;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .print-label-slot.cut-guides {
+    outline: 0.2mm dashed #cbd5e1;
+  }
+
+  .print-label-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .print-el {
+    position: absolute;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .print-el svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    shape-rendering: crispEdges;
+  }
+
+  .print-el img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}

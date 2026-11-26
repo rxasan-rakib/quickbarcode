@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Online Barcode Generator &amp; Custom Label Print Studio | QuickBarcode</title>
+  <meta name="description" content="Design, customize, and print any barcode or QR label in any size (mm, cm, inch). Works with thermal roll printers (Xprinter, Zebra, Rollo, Munbyn) and A4/US Letter sticker sheets. Supports Code 128, EAN-13, UPC-A, bulk CSV & PDF export. 100% free & fast.">
+  <meta name="keywords" content="barcode generator, barcode print system, custom barcode label maker, thermal barcode printer online, A4 sticker sheet barcode print, Code 128 generator, EAN-13 barcode maker, bulk CSV barcode printing, price tag barcode creator">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="canonical" href="https://quickbarcode.netlify.app/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="QuickBarcode">
+  <meta property="og:title" content="Free Online Barcode Generator &amp; Custom Label Print Studio">
+  <meta property="og:description" content="Create and print any size barcode &amp; QR label directly from your browser. Supports Thermal printers, A4/Letter sticker grids, Code 128, EAN-13, UPC, and Bulk CSV.">
+  <meta property="og:url" content="https://quickbarcode.netlify.app/">
+  <meta property="og:image" content="https://quickbarcode.netlify.app/assets/og-image.svg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Online Barcode Generator &amp; Custom Label Print Studio">
+  <meta name="twitter:description" content="Design &amp; print exact-size thermal or A4 barcode labels with live drag-and-drop, bulk CSV, and 300 DPI PDF export.">
+  <meta name="twitter:image" content="https://quickbarcode.netlify.app/assets/og-image.svg">
+
+  <!-- Modern Typography: Inter + JetBrains Mono (Non-blocking display=swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Structured Data: WebApplication + HowTo + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "QuickBarcode — Barcode & Label Print Studio",
+        "url": "https://quickbarcode.netlify.app/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "browserRequirements": "Requires JavaScript. Works offline once loaded.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Advanced static online barcode and QR code label designer and print studio supporting custom sizes in mm, cm, and inches for thermal printers and A4/US Letter sticker sheets, bulk CSV import, sequential numbering, and PDF/SVG/PNG export.",
+        "featureList": [
+          "Visual drag-and-drop label designer with mm/cm/inch rulers",
+          "Supports Code 128, EAN-13, EAN-8, UPC-A, Code 39, ITF-14, Codabar, MSI, Pharmacode, and QR Code",
+          "Exact physical thermal roll printing (50x30mm, 40x30mm, 58x40mm, 4x6 shipping, and custom sizes)",
+          "A4 & US Letter multi-label sticker sheet grid with partially-used sheet skip offset",
+          "Bulk sequential barcode generator and CSV/Excel paste import",
+          "Direct Print, Multi-Page PDF, 300 DPI PNG, and Vector SVG export",
+          "100% client-side privacy — no data leaves your browser"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Design and Print Custom Barcode Labels Online",
+        "description": "Step-by-step guide to creating and printing scannable thermal or A4 sheet barcode labels using QuickBarcode.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Choose Label Size & Printer Mode",
+            "text": "Open the Size tab, pick Thermal Roll or A4/Letter Sticker Sheet, and select a preset or enter custom width and height in mm, cm, or inches."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Select Barcode Type & Enter Product Data",
+            "text": "Choose Code 128, EAN-13, UPC-A, or another format, then type your barcode number, product name, price, and store name—or paste rows from Excel/CSV for bulk printing."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Customize Layout Visually",
+            "text": "Drag, resize, and align barcodes, QR codes, text fields, logos, and borders directly on the interactive millimeter canvas until the Scannability Meter shows Scanner-Ready."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Print Directly or Export Print-Ready PDF",
+            "text": "Click Print Now (set scale to 100% and margins to None in your browser print dialog) or download a 300 DPI exact-size PDF, PNG, or Vector SVG."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is QuickBarcode completely free for commercial retail and business printing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. QuickBarcode is 100% free to use for shops, supermarkets, pharmacies, warehouses, clothing brands, and e-commerce sellers with no watermarks or registration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which thermal barcode printers are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "QuickBarcode works with all thermal label printers that have an OS print driver, including Xprinter, Zebra, Munbyn, Rollo, Rongta, TSC, Brother QL, Dymo, and Epson TM printers, as well as standard A4 and US Letter laser or inkjet printers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I print on A4 sticker paper without misalignment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switch to A4 / Letter Sheet mode, choose your sticker grid (such as 3x8 or 3x7) or enter exact page margins and gaps, then in your browser print dialog select Actual Size (100% scale) and Margins: None."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I print hundreds of different barcodes from Excel or CSV at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. In the Data tab, switch Mode to CSV / Excel, paste columns directly from Excel or Google Sheets (or upload a .csv file), and click Print Now or Download PDF to generate every product label using your exact custom layout."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my store inventory or product data uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. QuickBarcode is a 100% static client-side web application. All barcode rendering, CSV parsing, saved templates, and PDF exports run locally inside your web browser."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Clean Top Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="QuickBarcode Home">
+        <img src="assets/favicon.svg" alt="" width="30" height="30">
+        <span>QuickBarcode</span>
+        <span class="brand-badge">Free Studio</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Studio</a>
+        <a href="guides/barcode-types.html">Barcode Formats</a>
+        <a href="guides/thermal-printer-setup.html">Printer Setup</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-sm" id="btn-pdf-header">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>PDF</span>
+        </button>
+        <button type="button" class="btn btn-sm btn-primary" id="btn-print-header">
+          <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Print Labels</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Subtle SEO H1 Heading Row -->
+  <section class="studio-hero" aria-label="Introduction">
+    <div>
+      <h1>Online Barcode &amp; Custom Label Print Studio</h1>
+      <p>Create any label size for Thermal Roll printers or A4/Letter sticker sheets with bulk Excel/CSV &amp; vector quality.</p>
+    </div>
+    <div class="studio-hero-badges">
+      <span class="pill-badge">100% Browser-Side</span>
+      <span class="pill-badge">Exact 1:1 mm Scale</span>
+      <span class="pill-badge">No Sign-Up Needed</span>
+    </div>
+  </section>
+
+  <!-- CLEAN 2-COLUMN STUDIO WORKSPACE -->
+  <main id="studio" class="studio-shell">
+    <!-- LEFT SIDEBAR: Unified 4-Tab Control Panel -->
+    <aside class="panel sidebar-panel" aria-label="Label Studio Controls">
+      <div class="tab-bar" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="content" role="tab">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>Data</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="size" role="tab">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          <span>Size</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="design" role="tab">
+          <svg class="ico" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span>Design</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="templates" role="tab">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          <span>Templates</span>
+        </button>
+      </div>
+
+      <div class="panel-scroll">
+        <!-- TAB 1: DATA & BULK -->
+        <div id="tab-content" class="tab-pane active">
+          <div class="field-group">
+            <span class="field-label">Generation Mode</span>
+            <div class="segmented">
+              <button type="button" data-batch-mode="single" class="active">Single</button>
+              <button type="button" data-batch-mode="sequence">Series</button>
+              <button type="button" data-batch-mode="csv">CSV / Excel</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="input-barcode-format">Barcode Format</label>
+            <select id="input-barcode-format" class="select"></select>
+          </div>
+
+          <!-- SINGLE MODE -->
+          <div id="mode-single-pane">
+            <div class="field-group">
+              <label class="field-label" for="input-code">
+                <span>Barcode / SKU Value</span>
+                <button type="button" class="btn btn-xs" id="btn-random-code">Random</button>
+              </label>
+              <input type="text" id="input-code" class="input" placeholder="e.g. SKU-2026-0048 or 8901234567890">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-title">Product Title</label>
+              <input type="text" id="input-title" class="input" placeholder="Product Name">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-subtitle">Subtitle / Variant / Expiry</label>
+              <input type="text" id="input-subtitle" class="input" placeholder="Size: L • Exp: 12/2027">
+            </div>
+
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="input-currency">Currency</label>
+                <select id="input-currency" class="select">
+                  <option value="$">$ (USD)</option>
+                  <option value="৳">৳ (BDT)</option>
+                  <option value="₹">₹ (INR)</option>
+                  <option value="€">€ (EUR)</option>
+                  <option value="£">£ (GBP)</option>
+                  <option value="AED ">AED</option>
+                  <option value="SAR ">SAR</option>
+                  <option value="RM ">RM</option>
+                  <option value="">None</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="input-price">Price / MRP</label>
+                <input type="text" id="input-price" class="input" placeholder="24.99">
+              </div>
+            </div>
+
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="input-brand">Store / Brand</label>
+                <input type="text" id="input-brand" class="input" placeholder="STORE NAME">
+              </div>
+              <div>
+                <label class="field-label" for="input-single-copies">Copies</label>
+                <input type="number" id="input-single-copies" class="input" min="1" max="500" value="1">
+              </div>
+            </div>
+          </div>
+
+          <!-- SEQUENCE MODE -->
+          <div id="mode-sequence-pane" style="display:none;">
+            <p class="field-hint" style="margin-top:0;margin-bottom:0.75rem;">Generate sequential barcodes (e.g. SKU-0001 to SKU-0050) automatically using your current label layout.</p>
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="seq-prefix">Prefix</label>
+                <input type="text" id="seq-prefix" class="input" value="SKU-2026-">
+              </div>
+              <div>
+                <label class="field-label" for="seq-suffix">Suffix</label>
+                <input type="text" id="seq-suffix" class="input" placeholder="Optional">
+              </div>
+            </div>
+            <div class="grid-3 field-group">
+              <div>
+                <label class="field-label" for="seq-start">Start #</label>
+                <input type="number" id="seq-start" class="input" value="1">
+              </div>
+              <div>
+                <label class="field-label" for="seq-count">Quantity</label>
+                <input type="number" id="seq-count" class="input" min="1" max="1000" value="12">
+              </div>
+              <div>
+                <label class="field-label" for="seq-step">Step</label>
+                <input type="number" id="seq-step" class="input" min="1" value="1">
+              </div>
+            </div>
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="seq-pad">Zero Padding</label>
+                <input type="number" id="seq-pad" class="input" min="0" max="12" value="4">
+              </div>
+              <div>
+                <label class="field-label" for="seq-copies">Copies Each</label>
+                <input type="number" id="seq-copies" class="input" min="1" max="100" value="1">
+              </div>
+            </div>
+          </div>
+
+          <!-- CSV / EXCEL MODE -->
+          <div id="mode-csv-pane" style="display:none;">
+            <div class="field-group">
+              <label class="field-label" for="csv-textarea">
+                <span>Paste Excel / CSV Rows</span>
+                <button type="button" class="btn btn-xs" id="btn-download-sample-csv">Sample CSV</button>
+              </label>
+              <textarea id="csv-textarea" class="textarea" placeholder="code,title,subtitle,price,brand,copies"></textarea>
+              <p class="field-hint">Columns: <code>code, title, subtitle, price, brand, copies</code> (supports comma or direct Excel copy-paste).</p>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="csv-file-input">Or Upload .CSV File</label>
+              <input type="file" id="csv-file-input" accept=".csv,.txt" class="input">
+            </div>
+          </div>
+
+          <div id="batch-preview-box"></div>
+        </div>
+
+        <!-- TAB 2: SIZE & PAGE -->
+        <div id="tab-size" class="tab-pane">
+          <div class="field-group">
+            <span class="field-label">Printer Type</span>
+            <div class="segmented">
+              <button type="button" data-print-mode="thermal" class="active">Thermal Roll</button>
+              <button type="button" data-print-mode="sheet">A4 / Letter Sheet</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">Unit</span>
+            <div class="segmented">
+              <button type="button" data-unit="mm" class="active">mm</button>
+              <button type="button" data-unit="cm">cm</button>
+              <button type="button" data-unit="in">inch</button>
+            </div>
+          </div>
+
+          <div id="thermal-size-section">
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="input-label-w">Width (<span class="unit-label">mm</span>)</label>
+                <input type="number" step="0.5" min="10" max="300" id="input-label-w" class="input">
+              </div>
+              <div>
+                <label class="field-label" for="input-label-h">Height (<span class="unit-label">mm</span>)</label>
+                <input type="number" step="0.5" min="8" max="300" id="input-label-h" class="input">
+              </div>
+            </div>
+            <button type="button" class="btn btn-sm btn-primary" id="btn-apply-custom-size" style="width:100%;margin-bottom:1.1rem;">Apply Custom Size</button>
+
+            <h3 class="section-mini-title">Thermal Roll Presets</h3>
+            <div id="thermal-preset-grid" class="preset-grid"></div>
+          </div>
+
+          <div id="sheet-size-section" style="display:none;">
+            <h3 class="section-mini-title">A4 &amp; US Letter Grids</h3>
+            <div id="sheet-preset-grid" class="preset-grid" style="margin-bottom:1.1rem;"></div>
+
+            <h3 class="section-mini-title">Custom Sheet Dimensions (mm)</h3>
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="sheet-page-w">Page W</label>
+                <input type="number" step="0.1" id="sheet-page-w" class="input" value="210">
+              </div>
+              <div>
+                <label class="field-label" for="sheet-page-h">Page H</label>
+                <input type="number" step="0.1" id="sheet-page-h" class="input" value="297">
+              </div>
+            </div>
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="sheet-cols">Columns</label>
+                <input type="number" min="1" max="12" id="sheet-cols" class="input" value="3">
+              </div>
+              <div>
+                <label class="field-label" for="sheet-rows">Rows</label>
+                <input type="number" min="1" max="30" id="sheet-rows" class="input" value="8">
+              </div>
+            </div>
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="sheet-mt">Top Margin</label>
+                <input type="number" step="0.5" min="0" id="sheet-mt" class="input" value="0.5">
+              </div>
+              <div>
+                <label class="field-label" for="sheet-ml">Left Margin</label>
+                <input type="number" step="0.5" min="0" id="sheet-ml" class="input" value="0">
+              </div>
+            </div>
+            <div class="grid-2 field-group">
+              <div>
+                <label class="field-label" for="sheet-gx">Gap X</label>
+                <input type="number" step="0.5" min="0" id="sheet-gx" class="input" value="0">
+              </div>
+              <div>
+                <label class="field-label" for="sheet-gy">Gap Y</label>
+                <input type="number" step="0.5" min="0" id="sheet-gy" class="input" value="0">
+              </div>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="sheet-skip">Skip Already-Used Stickers</label>
+              <input type="number" min="0" max="100" id="sheet-skip" class="input" value="0">
+              <p class="field-hint">Start printing from a specific slot on a partially used sheet.</p>
+            </div>
+            <label class="checkbox-row field-group">
+              <input type="checkbox" id="sheet-cut-guides">
+              <span>Show light cut guides when printing</span>
+            </label>
+          </div>
+
+          <hr class="divider">
+          <h3 class="section-mini-title">Label Surface</h3>
+          <div class="grid-2 field-group">
+            <div>
+              <label class="field-label" for="input-label-bg">Background</label>
+              <input type="color" id="input-label-bg" value="#ffffff" style="width:100%;">
+            </div>
+            <div>
+              <label class="field-label" for="input-label-radius">Corner Radius (mm)</label>
+              <input type="number" step="0.5" min="0" max="10" id="input-label-radius" class="input" value="1.2">
+            </div>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="input-label-border">
+            <span>Show Outer Border</span>
+          </label>
+        </div>
+
+        <!-- TAB 3: DESIGN (ADD ELEMENTS + LAYERS + INSPECTOR) -->
+        <div id="tab-design" class="tab-pane">
+          <h3 class="section-mini-title">Add Element</h3>
+          <div class="grid-3 field-group">
+            <button type="button" class="btn btn-xs" id="btn-add-text">+ Text</button>
+            <button type="button" class="btn btn-xs" id="btn-add-barcode">+ Barcode</button>
+            <button type="button" class="btn btn-xs" id="btn-add-qr">+ QR Code</button>
+            <button type="button" class="btn btn-xs" id="btn-add-line">+ Line</button>
+            <button type="button" class="btn btn-xs" id="btn-add-box">+ Box</button>
+            <label class="btn btn-xs" style="cursor:pointer;">
+              + Logo
+              <input type="file" id="input-add-logo" accept="image/*" style="display:none;">
+            </label>
+          </div>
+
+          <h3 class="section-mini-title">Layers</h3>
+          <div id="layer-list" class="layer-list"></div>
+
+          <h3 class="section-mini-title">Selected Element</h3>
+          <div class="inspector-box">
+            <div id="element-inspector"></div>
+          </div>
+        </div>
+
+        <!-- TAB 4: TEMPLATES & SAVED -->
+        <div id="tab-templates" class="tab-pane">
+          <h3 class="section-mini-title">24 Unique Designer Templates</h3>
+          <div id="template-filter-bar" class="template-filter-bar"></div>
+          <div id="starter-templates-list"></div>
+
+          <hr class="divider">
+          <h3 class="section-mini-title">Save Your Custom Design</h3>
+          <div class="field-group">
+            <input type="text" id="input-save-name" class="input" placeholder="e.g. My Shop 50x30 Price Tag">
+          </div>
+          <div class="field-group" style="display:flex;gap:0.45rem;">
+            <button type="button" class="btn btn-sm btn-primary" id="btn-save-design" style="flex:1;">Save Design</button>
+            <button type="button" class="btn btn-sm" id="btn-export-json" title="Backup JSON">Export</button>
+            <label class="btn btn-sm" style="cursor:pointer;" title="Restore JSON">
+              Import
+              <input type="file" id="input-import-json" accept=".json" style="display:none;">
+            </label>
+          </div>
+          <div id="saved-designs-list"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT STAGE: Wide, Clean Interactive Canvas & Export Controls -->
+    <section class="panel canvas-panel" aria-label="Interactive Label Preview">
+      <div class="canvas-toolbar">
+        <div class="toolbar-group">
+          <div class="segmented">
+            <button type="button" id="btn-view-editor" class="active">Design Canvas</button>
+            <button type="button" id="btn-view-sheet">Print Preview</button>
+          </div>
+          <span class="toolbar-sep"></span>
+          <button type="button" class="btn btn-xs btn-icon" id="btn-undo" title="Undo (Ctrl+Z)" disabled>
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+          </button>
+          <button type="button" class="btn btn-xs btn-icon" id="btn-redo" title="Redo (Ctrl+Y)" disabled>
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7"/></svg>
+          </button>
+        </div>
+
+        <div class="toolbar-group">
+          <span id="canvas-dim-badge" class="dim-pill">50 × 30 mm</span>
+          <button type="button" class="btn btn-xs btn-active-toggle" id="btn-toggle-grid" title="Toggle Snap Grid">Grid</button>
+          <button type="button" class="btn btn-xs btn-active-toggle" id="btn-toggle-safe" title="Toggle Safe Print Margin">Safe</button>
+          <span class="toolbar-sep"></span>
+          <button type="button" class="btn btn-xs btn-icon" id="btn-zoom-out" title="Zoom Out">−</button>
+          <button type="button" class="btn btn-xs" id="btn-zoom-fit" title="Reset Zoom">Fit</button>
+          <button type="button" class="btn btn-xs btn-icon" id="btn-zoom-in" title="Zoom In">+</button>
+        </div>
+      </div>
+
+      <div id="canvas-stage" class="canvas-stage">
+        <div id="label-viewport-wrap" class="label-viewport-wrap">
+          <div id="ruler-top" class="ruler-top"></div>
+          <div id="ruler-left" class="ruler-left"></div>
+          <div id="label-canvas" class="label-canvas show-grid show-safe" aria-label="Interactive Barcode Label Canvas"></div>
+        </div>
+        <div id="sheet-preview-wrap" style="display:none;"></div>
+
+        <div class="canvas-hint-bar">
+          <span>Drag to move</span>
+          <span>•</span>
+          <span>Drag corners to resize</span>
+          <span>•</span>
+          <span>Double-click any item to style fonts &amp; colors</span>
+        </div>
+      </div>
+
+      <div class="canvas-footer">
+        <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap;">
+          <span id="quality-pill" class="quality-pill good">● Scanner-Ready</span>
+          <span id="print-count-badge" class="dim-pill">1 label</span>
+        </div>
+
+        <div class="export-bar">
+          <button type="button" class="btn btn-sm" id="btn-export-svg" title="Download Crisp Vector SVG">SVG</button>
+          <button type="button" class="btn btn-sm" id="btn-export-png" title="Download 300 DPI High-Res PNG">PNG</button>
+          <button type="button" class="btn btn-sm btn-success" id="btn-export-pdf" title="Download Exact-mm Print-Ready PDF">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download PDF</span>
+          </button>
+          <button type="button" class="btn btn-sm btn-primary" id="btn-print-main" title="Direct Thermal or Sheet Print (Ctrl+P)">
+            <svg class="ico ico-sm" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            <span>Print Now</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ADSENSE SLOT 1: Responsive Leaderboard Below Studio -->
+  <div class="ad-container" aria-label="Advertisement">
+    <div class="ad-slot" data-ad-slot-key="studio_below">
+      <span class="ad-label">Advertisement</span>
+      <p class="ad-placeholder-note">Google AdSense Responsive Leaderboard Slot (Configure in <code>js/ads-config.js</code>)</p>
+    </div>
+  </div>
+
+  <!-- RICH SEO CONTENT SECTIONS -->
+  <div class="content-wrap">
+    <section class="content-section" id="features">
+      <h2>Why Use QuickBarcode for Custom Barcode Printing?</h2>
+      <p>
+        Traditional barcode software forces you to install bulky desktop drivers, pay recurring monthly fees, or fight with fixed label templates that never fit your sticker roll. <strong>QuickBarcode</strong> gives shops, pharmacies, supermarkets, clothing brands, warehouses, and e-commerce sellers a complete, zero-install <strong>online barcode print studio</strong> that runs 100% locally in your browser at instant static-site speed.
+      </p>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Any Custom Label Size</h3>
+          <p>Enter exact width and height in <strong>millimeters (mm), centimeters (cm), or inches</strong>—from tiny 30×20mm jewelry tags to 50×30mm retail stickers and 4×6" shipping labels.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Thermal &amp; A4 Sticker Sheets</h3>
+          <p>Switch seamlessly between 1-up thermal roll printing (Xprinter, Zebra, Rollo, Munbyn, Brother, Rongta) and multi-column A4 or US Letter sticker grids with start-offset skipping.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Drag-and-Drop Visual Editor</h3>
+          <p>Move, resize, rotate, and align barcodes, QR codes, prices, batch/expiry dates, store logos, and borders freely with live millimeter rulers and a built-in Scannability Quality Meter.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Bulk Sequence &amp; Excel/CSV Print</h3>
+          <p>Generate sequential SKU series (e.g., <code>SKU-0001</code> to <code>SKU-0500</code>) or paste entire inventory tables directly from Excel or Google Sheets to print hundreds of labels in seconds.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Vector SVG &amp; 300 DPI PDF</h3>
+          <p>Direct browser printing uses razor-sharp vector SVG bars with crisp edges. Need to send labels to a print shop? Export exact-scale multi-page PDFs, 300 DPI PNGs, or Vector SVGs.</p>
+        </article>
+        <article class="feature-card">
+          <h3>100% Private &amp; Offline-Capable</h3>
+          <p>Your pricing, SKU lists, and store designs never touch a remote server. Save unlimited custom templates locally in your browser or export portable JSON backups.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="formats">
+      <h2>Supported Barcode &amp; 2D Code Standards</h2>
+      <p>
+        Choosing the right barcode symbology guarantees fast, first-pass scanning across laser, CCD, and smartphone POS scanners. Explore our full <a href="guides/barcode-types.html">Barcode Formats Reference Guide</a> or review the quick comparison below:
+      </p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Barcode Format</th>
+              <th>Allowed Characters</th>
+              <th>Best Industry Use Case</th>
+              <th>Recommended Min Width</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Code 128 (Auto)</strong></td>
+              <td>Full ASCII (letters, numbers, symbols)</td>
+              <td>Retail SKUs, garment hangtags, courier tracking, pharmacy &amp; warehouse</td>
+              <td>30 mm+</td>
+            </tr>
+            <tr>
+              <td><strong>EAN-13</strong></td>
+              <td>12 or 13 digits (auto check-digit)</td>
+              <td>Supermarkets, grocery stores, international retail POS products</td>
+              <td>37.3 mm (standard)</td>
+            </tr>
+            <tr>
+              <td><strong>EAN-8</strong></td>
+              <td>7 or 8 digits (auto check-digit)</td>
+              <td>Cosmetics, stationery, and small consumer packaging</td>
+              <td>26.7 mm</td>
+            </tr>
+            <tr>
+              <td><strong>UPC-A</strong></td>
+              <td>11 or 12 digits (auto check-digit)</td>
+              <td>US and Canadian retail stores &amp; Amazon FBA retail listings</td>
+              <td>37.3 mm</td>
+            </tr>
+            <tr>
+              <td><strong>Code 39</strong></td>
+              <td>Uppercase A–Z, 0–9, <code>- . $ / + %</code></td>
+              <td>Industrial asset tracking, automotive parts, badges &amp; healthcare</td>
+              <td>38 mm+</td>
+            </tr>
+            <tr>
+              <td><strong>ITF-14</strong></td>
+              <td>13 or 14 digits</td>
+              <td>Outer corrugated shipping cartons &amp; wholesale case labels</td>
+              <td>65 mm+</td>
+            </tr>
+            <tr>
+              <td><strong>QR Code (2D)</strong></td>
+              <td>URLs, serial numbers, vCards, UTF-8 text</td>
+              <td>IT asset tags, warranty links, digital menus &amp; dual-scan shipping labels</td>
+              <td>12 × 12 mm+</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ADSENSE SLOT 2 -->
+    <div class="ad-container" style="padding:0;" aria-label="Advertisement">
+      <div class="ad-slot" data-ad-slot-key="mid_content">
+        <span class="ad-label">Advertisement</span>
+        <p class="ad-placeholder-note">Google AdSense Mid-Content Responsive Ad Slot</p>
+      </div>
+    </div>
+
+    <section class="content-section" id="calibration">
+      <h2>How to Print Barcodes with 1:1 Physical Accuracy</h2>
+      <p>
+        Most blurred or misaligned barcode prints happen because the browser applies "Fit to Page" scaling or adds default header/footer margins. Follow these four settings for crystal-clear results every time (or read our dedicated <a href="guides/thermal-printer-setup.html">Thermal &amp; A4 Printer Calibration Guide</a>):
+      </p>
+      <ol>
+        <li><strong>Match Paper Size in OS Driver:</strong> For thermal printers (Xprinter, Zebra, Munbyn, Rollo, Rongta), open Printer Preferences and set the Stock Size to the exact label dimensions you configured in QuickBarcode (for example, <code>50 × 30 mm</code>).</li>
+        <li><strong>Set Scale to 100% (Actual Size):</strong> In Chrome, Edge, or Firefox's Print dialog, open <em>More Settings</em> and set <strong>Scale → Custom 100%</strong> (never "Fit to printable area").</li>
+        <li><strong>Set Margins to None &amp; Disable Headers/Footers:</strong> Turn off browser URL/date headers and choose <strong>Margins: None</strong> so the label starts cleanly at <code>0 mm</code>.</li>
+        <li><strong>Enable Background Graphics:</strong> Keep <em>Background graphics</em> checked if your label uses dark price badges or shaded header bands.</li>
+      </ol>
+    </section>
+
+    <section class="content-section" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Is QuickBarcode really free with no watermarks?</summary>
+          <div class="faq-answer">
+            Yes. You can design, print, and export unlimited barcode and QR labels for personal or commercial business use completely free, without watermarks, sign-ups, or daily limits.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I print custom label sizes like 38×25mm, 50×30mm, or 4×6 inches?</summary>
+          <div class="faq-answer">
+            Yes. Open the <strong>Size</strong> tab, switch units between <code>mm</code>, <code>cm</code>, and <code>inch</code>, and type any custom width and height—or click one of the 10+ thermal presets and 8+ A4/US Letter sticker grid presets.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I print barcodes in bulk from Excel or Google Sheets?</summary>
+          <div class="faq-answer">
+            Select <strong>CSV / Excel</strong> in the Data tab, copy your rows directly from Excel or Google Sheets (with columns <code>code, title, subtitle, price, brand, copies</code>), and paste them into the box—or upload a <code>.csv</code> file. Every row automatically populates your visual label layout.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>What if I have a partially used A4 sticker sheet?</summary>
+          <div class="faq-answer">
+            In <strong>A4 / Letter Sheet</strong> mode, set the <strong>Skip Already-Used Stickers</strong> offset (for example, <code>5</code> if the first 5 stickers on your sheet were already peeled). QuickBarcode leaves those slots blank and begins printing cleanly on slot #6.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Why does my EAN-13 check digit update automatically?</summary>
+          <div class="faq-answer">
+            EAN-13, EAN-8, and UPC-A barcodes require a mathematically valid final check digit (modulo-10 weighted sum). If you enter 12 digits for EAN-13, QuickBarcode automatically computes the valid 13th check digit so every POS scanner reads it reliably.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I save my shop's custom label layout and use it again tomorrow?</summary>
+          <div class="faq-answer">
+            Yes. Your latest work auto-saves in your browser, and you can store multiple named label layouts inside the <strong>Templates</strong> tab—or click <strong>Export</strong> to share your exact shop template JSON with another computer.
+          </div>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="brand" style="margin-bottom:0.65rem;">
+          <img src="assets/favicon.svg" alt="" width="26" height="26">
+          <span>QuickBarcode</span>
+        </a>
+        <p style="font-size:0.86rem;color:var(--text-muted);margin:0;max-width:340px;">
+          Fast, static, privacy-first online barcode generator and custom label print studio for retail shops, pharmacies, warehouses, and e-commerce fulfillment.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Studio Tools</h4>
+        <ul>
+          <li><a href="#studio">Barcode Label Designer</a></li>
+          <li><a href="#formats">Supported Barcode Formats</a></li>
+          <li><a href="#calibration">Print Calibration Tips</a></li>
+          <li><a href="#faq">Common Questions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Guides &amp; Resources</h4>
+        <ul>
+          <li><a href="guides/barcode-types.html">Barcode Types Guide</a></li>
+          <li><a href="guides/thermal-printer-setup.html">Thermal &amp; A4 Printer Setup</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal &amp; Trust</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Support</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 QuickBarcode. All rights reserved.</span>
+      <span>100% Client-Side Static Web App • Zero Server Tracking</span>
+    </div>
+  </footer>
+
+  <!-- Hidden Exact-Scale Print Root -->
+  <div id="print-root" aria-hidden="true"></div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Self-Hosted Vendor Libraries & App Scripts (Relative Paths: Works on file:// & Netlify) -->
+  <script src="assets/vendor/JsBarcode.all.min.js" defer></script>
+  <script src="assets/vendor/qrcode.min.js" defer></script>
+  <script src="assets/vendor/jspdf.umd.min.js" defer></script>
+  <script src="js/protect.js" defer></script>
+  <script src="js/ads-config.js" defer></script>
+  <script src="js/analytics-config.js" defer></script>
+  <script src="js/tracker.js" defer></script>
+  <script src="js/presets.js" defer></script>
+  <script src="js/barcode-engine.js" defer></script>
+  <script src="js/batch.js" defer></script>
+  <script src="js/editor.js" defer></script>
+  <script src="js/export-print.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

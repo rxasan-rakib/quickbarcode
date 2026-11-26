@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your actual live Netlify or custom domain URL
+Sitemap: https://quickbarcode.netlify.app/sitemap.xml

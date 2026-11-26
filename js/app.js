@@ -1549,18 +1549,31 @@
     // Only boot full Studio on index.html (where #label-canvas exists)
     if (!document.getElementById("label-canvas")) return;
 
-    // Restore last autosaved session if present
-    try {
-      const auto = localStorage.getItem(STORAGE_LAST_KEY);
-      if (auto) {
-        const parsed = JSON.parse(auto);
-        if (parsed.design && Array.isArray(parsed.design.elements)) {
-          state.design = parsed.design;
-          if (parsed.sheet) state.sheet = parsed.sheet;
-          state.selectedElementId = state.design.elements[0]?.id || null;
-        }
+    // Restore last autosaved session OR apply deep-link ?template=<id> from SEO landing pages
+    const urlParams = new URLSearchParams(location.search);
+    const tplParam = urlParams.get("template");
+    const matchedTpl = tplParam ? templates.find((t) => t.id === tplParam) : null;
+
+    if (matchedTpl) {
+      state.design = deepClone(matchedTpl);
+      if (matchedTpl.sheetPresetId) {
+        const sp = window.LF_PRESETS.SHEET_PRESETS.find((x) => x.id === matchedTpl.sheetPresetId);
+        if (sp) Object.assign(state.sheet, { ...sp, presetId: sp.id });
       }
-    } catch (_) {}
+      state.selectedElementId = state.design.elements.find((e) => e.type === "barcode")?.id || state.design.elements[0]?.id || null;
+    } else {
+      try {
+        const auto = localStorage.getItem(STORAGE_LAST_KEY);
+        if (auto) {
+          const parsed = JSON.parse(auto);
+          if (parsed.design && Array.isArray(parsed.design.elements)) {
+            state.design = parsed.design;
+            if (parsed.sheet) state.sheet = parsed.sheet;
+            state.selectedElementId = state.design.elements[0]?.id || null;
+          }
+        }
+      } catch (_) {}
+    }
 
     initEventListeners();
     renderTemplatesAndSaved();

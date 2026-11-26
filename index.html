@@ -3,26 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Online Barcode Generator &amp; Custom Label Print Studio | QuickBarcode</title>
-  <meta name="description" content="Design, customize, and print any barcode or QR label in any size (mm, cm, inch). Works with thermal roll printers (Xprinter, Zebra, Rollo, Munbyn) and A4/US Letter sticker sheets. Supports Code 128, EAN-13, UPC-A, bulk CSV & PDF export. 100% free & fast.">
+  <title>QuickBarcode — Free Online Barcode &amp; Custom Label Printer</title>
+  <meta name="description" content="Design and print custom barcode &amp; QR labels in any size (mm, cm, inch). Works with thermal roll printers &amp; A4 sticker sheets. Code 128, EAN-13, bulk CSV &amp; PDF.">
   <meta name="keywords" content="barcode generator, barcode print system, custom barcode label maker, thermal barcode printer online, A4 sticker sheet barcode print, Code 128 generator, EAN-13 barcode maker, bulk CSV barcode printing, price tag barcode creator">
+  <meta name="author" content="QuickBarcode">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#2563eb">
   <link rel="canonical" href="https://quickbarcode.netlify.app/">
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Open Graph / Social Sharing (1200x630 PNG for Facebook, WhatsApp, LinkedIn & Google Discover) -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="QuickBarcode">
-  <meta property="og:title" content="Free Online Barcode Generator &amp; Custom Label Print Studio">
-  <meta property="og:description" content="Create and print any size barcode &amp; QR label directly from your browser. Supports Thermal printers, A4/Letter sticker grids, Code 128, EAN-13, UPC, and Bulk CSV.">
+  <meta property="og:title" content="QuickBarcode — Free Online Barcode &amp; Custom Label Printer">
+  <meta property="og:description" content="Create and print any size barcode &amp; QR label directly from your browser. Supports Thermal roll printers, A4/Letter sticker grids, Code 128, EAN-13, UPC &amp; Bulk CSV.">
   <meta property="og:url" content="https://quickbarcode.netlify.app/">
-  <meta property="og:image" content="https://quickbarcode.netlify.app/assets/og-image.svg">
+  <meta property="og:image" content="https://quickbarcode.netlify.app/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="QuickBarcode Free Online Barcode and Custom Label Print Studio">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Free Online Barcode Generator &amp; Custom Label Print Studio">
-  <meta name="twitter:description" content="Design &amp; print exact-size thermal or A4 barcode labels with live drag-and-drop, bulk CSV, and 300 DPI PDF export.">
-  <meta name="twitter:image" content="https://quickbarcode.netlify.app/assets/og-image.svg">
+  <meta name="twitter:title" content="QuickBarcode — Free Online Barcode &amp; Custom Label Printer">
+  <meta name="twitter:description" content="Design &amp; print exact-size thermal or A4 barcode labels with live drag-and-drop, 24 templates, 40 fonts, bulk CSV, and 300 DPI PDF export.">
+  <meta name="twitter:image" content="https://quickbarcode.netlify.app/assets/og-image.png">
 
   <!-- Modern Typography: Inter + JetBrains Mono (Non-blocking display=swap) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,19 +35,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/print.css" media="print">
 
-  <!-- Structured Data: WebApplication + HowTo + FAQPage -->
+  <!-- Structured Data: Organization + WebSite + WebApplication + HowTo + FAQPage -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "name": "QuickBarcode",
+        "url": "https://quickbarcode.netlify.app/",
+        "logo": "https://quickbarcode.netlify.app/assets/icon-512.png"
+      },
+      {
+        "@type": "WebSite",
+        "name": "QuickBarcode",
+        "url": "https://quickbarcode.netlify.app/"
+      },
+      {
         "@type": "WebApplication",
         "name": "QuickBarcode — Barcode & Label Print Studio",
         "url": "https://quickbarcode.netlify.app/",
+        "image": "https://quickbarcode.netlify.app/assets/og-image.png",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Any (Web Browser)",
         "browserRequirements": "Requires JavaScript. Works offline once loaded.",
@@ -51,15 +70,15 @@
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "Advanced static online barcode and QR code label designer and print studio supporting custom sizes in mm, cm, and inches for thermal printers and A4/US Letter sticker sheets, bulk CSV import, sequential numbering, and PDF/SVG/PNG export.",
+        "description": "Free static online barcode and QR code label designer and print studio supporting custom sizes in mm, cm, and inches for thermal printers and A4/US Letter sticker sheets, bulk CSV import, 24 templates, 40 fonts, and PDF/SVG/PNG export.",
         "featureList": [
           "Visual drag-and-drop label designer with mm/cm/inch rulers",
+          "24 industry-ready templates and 40 popular fonts including Bangla",
           "Supports Code 128, EAN-13, EAN-8, UPC-A, Code 39, ITF-14, Codabar, MSI, Pharmacode, and QR Code",
           "Exact physical thermal roll printing (50x30mm, 40x30mm, 58x40mm, 4x6 shipping, and custom sizes)",
           "A4 & US Letter multi-label sticker sheet grid with partially-used sheet skip offset",
           "Bulk sequential barcode generator and CSV/Excel paste import",
-          "Direct Print, Multi-Page PDF, 300 DPI PNG, and Vector SVG export",
-          "100% client-side privacy — no data leaves your browser"
+          "Direct Print, Multi-Page PDF, 300 DPI PNG, and Vector SVG export"
         ]
       },
       {
@@ -365,15 +384,15 @@
             </div>
             <button type="button" class="btn btn-sm btn-primary" id="btn-apply-custom-size" style="width:100%;margin-bottom:1.1rem;">Apply Custom Size</button>
 
-            <h3 class="section-mini-title">Thermal Roll Presets</h3>
+            <div class="section-mini-title">Thermal Roll Presets</div>
             <div id="thermal-preset-grid" class="preset-grid"></div>
           </div>
 
           <div id="sheet-size-section" style="display:none;">
-            <h3 class="section-mini-title">A4 &amp; US Letter Grids</h3>
+            <div class="section-mini-title">A4 &amp; US Letter Grids</div>
             <div id="sheet-preset-grid" class="preset-grid" style="margin-bottom:1.1rem;"></div>
 
-            <h3 class="section-mini-title">Custom Sheet Dimensions (mm)</h3>
+            <div class="section-mini-title">Custom Sheet Dimensions (mm)</div>
             <div class="grid-2 field-group">
               <div>
                 <label class="field-label" for="sheet-page-w">Page W</label>
@@ -426,7 +445,7 @@
           </div>
 
           <hr class="divider">
-          <h3 class="section-mini-title">Label Surface</h3>
+          <div class="section-mini-title">Label Surface</div>
           <div class="grid-2 field-group">
             <div>
               <label class="field-label" for="input-label-bg">Background</label>
@@ -445,7 +464,7 @@
 
         <!-- TAB 3: DESIGN (ADD ELEMENTS + LAYERS + INSPECTOR) -->
         <div id="tab-design" class="tab-pane">
-          <h3 class="section-mini-title">Add Element</h3>
+          <div class="section-mini-title">Add Element</div>
           <div class="grid-3 field-group">
             <button type="button" class="btn btn-xs" id="btn-add-text">+ Text</button>
             <button type="button" class="btn btn-xs" id="btn-add-barcode">+ Barcode</button>
@@ -458,10 +477,10 @@
             </label>
           </div>
 
-          <h3 class="section-mini-title">Layers</h3>
+          <div class="section-mini-title">Layers</div>
           <div id="layer-list" class="layer-list"></div>
 
-          <h3 class="section-mini-title">Selected Element</h3>
+          <div class="section-mini-title">Selected Element</div>
           <div class="inspector-box">
             <div id="element-inspector"></div>
           </div>
@@ -469,12 +488,12 @@
 
         <!-- TAB 4: TEMPLATES & SAVED -->
         <div id="tab-templates" class="tab-pane">
-          <h3 class="section-mini-title">24 Unique Designer Templates</h3>
+          <div class="section-mini-title">24 Unique Designer Templates</div>
           <div id="template-filter-bar" class="template-filter-bar"></div>
           <div id="starter-templates-list"></div>
 
           <hr class="divider">
-          <h3 class="section-mini-title">Save Your Custom Design</h3>
+          <div class="section-mini-title">Save Your Custom Design</div>
           <div class="field-group">
             <input type="text" id="input-save-name" class="input" placeholder="e.g. My Shop 50x30 Price Tag">
           </div>
@@ -742,11 +761,11 @@
       </div>
 
       <div class="footer-col">
-        <h4>Studio Tools</h4>
+        <h4>Barcode Tools</h4>
         <ul>
-          <li><a href="#studio">Barcode Label Designer</a></li>
-          <li><a href="#formats">Supported Barcode Formats</a></li>
-          <li><a href="#calibration">Print Calibration Tips</a></li>
+          <li><a href="ean-13-barcode-generator.html">EAN-13 Barcode Generator</a></li>
+          <li><a href="a4-barcode-sheet-printer.html">A4 Sticker Sheet Printer</a></li>
+          <li><a href="shipping-label-maker.html">4×6 Shipping Label Maker</a></li>
           <li><a href="#faq">Common Questions</a></li>
         </ul>
       </div>
@@ -756,6 +775,8 @@
         <ul>
           <li><a href="guides/barcode-types.html">Barcode Types Guide</a></li>
           <li><a href="guides/thermal-printer-setup.html">Thermal &amp; A4 Printer Setup</a></li>
+          <li><a href="#formats">Supported Formats Table</a></li>
+          <li><a href="#calibration">1:1 Print Calibration Tips</a></li>
         </ul>
       </div>
 

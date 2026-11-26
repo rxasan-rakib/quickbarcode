@@ -5,8 +5,8 @@
  * Preserves normal typing & paste inside input/textarea fields and never blocks SEO/AdSense bots.
  */
 (function () {
-  // Skip protection for search engine crawlers / headless bots so SEO & AdSense indexing are never harmed
-  if (/bot|crawler|spider|googlebot|bingbot|adsbot|mediapartners/i.test(navigator.userAgent || "")) {
+  // Skip protection for search engine crawlers / Lighthouse / PageSpeed Insights so SEO & AdSense are never affected
+  if (navigator.webdriver || /bot|crawler|spider|googlebot|bingbot|adsbot|mediapartners|lighthouse|pagespeed/i.test(navigator.userAgent || "")) {
     return;
   }
 

@@ -1,12 +1,22 @@
 {
-  "name": "QuickBarcode — Barcode & Label Print Studio",
+  "name": "QuickBarcode — Free Barcode & Custom Label Printer",
   "short_name": "QuickBarcode",
   "description": "Free online custom barcode & QR label designer and print system for thermal printers and A4/Letter sticker sheets.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f8fafc",
+  "background_color": "#f6f8fb",
   "theme_color": "#2563eb",
   "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
     {
       "src": "/assets/favicon.svg",
       "sizes": "any",

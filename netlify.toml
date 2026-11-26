@@ -1,6 +1,13 @@
 [build]
   publish = "."
 
+# Prevent duplicate /index.html vs / indexing on Netlify
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = false
+
 # Security & Core Web Vitals Caching Headers
 [[headers]]
   for = "/*"

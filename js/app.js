@@ -161,11 +161,15 @@
     editorWrap.style.display = "inline-block";
     sheetWrap.style.display = "none";
 
-    // Auto-calculate comfortable base scale so label fits cleanly inside stage
-    const stageW = Math.max(320, stage.clientWidth - 90);
-    const stageH = Math.max(300, stage.clientHeight - 90);
-    const baseScale = Math.min(stageW / state.design.widthMm, stageH / state.design.heightMm, 9.5);
-    const pxPerMm = Math.max(2.2, baseScale * state.zoom);
+    // Auto-calculate comfortable base scale so label fits cleanly inside stage on both Desktop & Mobile
+    const isMobile = window.innerWidth <= 760;
+    const padX = isMobile ? 54 : 90;
+    const stageW = Math.max(180, stage.clientWidth - padX);
+    const stageH = isMobile
+      ? Math.max(170, Math.min(270, window.innerHeight * 0.35))
+      : Math.max(300, stage.clientHeight - 90);
+    const baseScale = Math.min(stageW / state.design.widthMm, stageH / state.design.heightMm, isMobile ? 6.5 : 9.5);
+    const pxPerMm = Math.max(1.4, baseScale * state.zoom);
     state.pxPerMm = pxPerMm;
 
     const pxW = state.design.widthMm * pxPerMm;
@@ -256,7 +260,7 @@
     container.appendChild(note);
 
     const stageEl = document.getElementById("canvas-stage");
-    const availW = Math.max(240, (stageEl ? stageEl.clientWidth : 440) - 48);
+    const availW = Math.max(180, (stageEl ? stageEl.clientWidth : 340) - 36);
     const scale = Math.min(1.85, availW / s.pageW);
     const page = document.createElement("div");
     page.className = "sheet-preview-page";
